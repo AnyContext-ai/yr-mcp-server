@@ -41,7 +41,8 @@ async def get_weather_forecast_compact(latitude: float, longitude: float, altitu
     result = await make_weather_forecast_request(
         type='compact',
         latitude=latitude, 
-        longitude=longitude
+        longitude=longitude,
+        altitude=altitude
     )
     return result
         
@@ -57,7 +58,8 @@ async def get_weather_forecast_complete(latitude: float, longitude: float, altit
     result = await make_weather_forecast_request(
         type='complete',
         latitude=latitude, 
-        longitude=longitude
+        longitude=longitude,
+        altitude=altitude
     )
     return result
 
